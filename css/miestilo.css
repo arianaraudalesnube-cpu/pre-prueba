@@ -1,0 +1,106 @@
+body{
+    background-color: beige;
+}
+
+#topbar{
+    background-color: #09947D;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#topbar a{
+    color: white;
+    text-decoration: none;
+}
+
+#menu{
+    background-color: #005751;
+}
+
+
+#menu a{
+    color: white;
+    text-decoration: none;
+}
+
+#hero{
+    background-color: #005751;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.white{
+    color: white;
+}
+
+#hero p{
+    color: white;
+    text-decoration: none;
+}
+
+.padding-20px{
+    padding-top: 20px;
+}
+
+.border{
+    border-radius: 15px;
+}
+
+.sombras{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#about-us{
+    background-color: white;
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+.titulo_pequeno_verde{
+    color:#ffffff;
+    font-weight: bold;
+    background-color: #09947D;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.padding40{
+    padding-top: 40px;
+}
+
+.verdesito{
+    color: #003A36;
+}
+
+.iconogrande{
+    font-size: 50px;
+    color: #005751;
+}
+
+#footerend{
+    background-color: #F1F8F7;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.iconomediano{
+    font-size: 15px;
+    color: #005751;
+}
+
+.paddingiz{
+    padding-left: 10px;
+}
+
+#contactinfo{
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.paddingint{
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
